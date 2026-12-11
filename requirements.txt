@@ -1,0 +1,8 @@
+# Install with: .venv/bin/pip install -r requirements.txt
+numpy
+pandas>=2.2        # cross_sectional_momentum.py uses the "ME" resample alias
+yfinance>=0.2.48   # needs the multi_level_index argument
+statsmodels        # mean_reversion.py, pairs_trading.py
+matplotlib         # backtesting/backtest_pair_trading.py
+xlrd               # only for local .xls price files in backtesting/
+openpyxl           # only for local .xlsx price files in backtesting/
