@@ -21,7 +21,7 @@ Guidance for agents working in this repository.
 | `backtesting/chan_example_3_6.png` | Chart written by `backtest_pair_trading.py` | Output, overwritten on every run |
 | `README.md` | User-facing guide: setup, running each script, troubleshooting | Covers the seven CLI scripts and `stats.py`, not `event_driven.py` or `risk_managament.py` |
 
-Only `backtesting/sweep_thresholds.py` imports another project file (`backtest_pair_trading`, found because both files share a folder). It is a git repository (branch `main`, initialised 2026-12-11; `.gitignore` excludes `.venv/`, `__pycache__/`, `bot.log`, `STOP` and the regenerated chart), meant to be pushed to a private GitHub repo so it can be used from Claude Code cloud sessions and other laptops. Dependencies are in `requirements.txt`. There are no tests. When a script's options or output change, update both this file and `README.md`.
+Only `backtesting/sweep_thresholds.py` imports another project file (`backtest_pair_trading`, found because both files share a folder). It is a git repository (branch `master`, initialised 2026-12-11; `.gitignore` excludes `.venv/`, `__pycache__/`, `bot.log`, `STOP` and the regenerated chart), pushed over SSH to the GitHub repo `JozekNozek/finance` so it can be used from Claude Code cloud sessions and other laptops. Dependencies are in `requirements.txt`. There are no tests. When a script's options or output change, update both this file and `README.md`.
 
 ## Dependencies and setup
 
